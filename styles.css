@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Noto Sans', sans-serif;
+}       
+
+header {
+    background-color: #f2f2f2;
+    padding: 25px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    color:#afa276;
+}
+
+nav {
+    margin-left:30px;
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    color:#afa276;
+}
+a {
+   margin-right:20px;
+   cursor:pointer;
+}
+
+a:nth-child(5) {
+    opacity: 0.5;
+}
+a:active {
+    color: green;
+    font-size: 20px;
+}
+
+img {
+    display:inline-block;
+    margin-left: 100px;
+    margin-top: 20px;
+    width:500px;
+    position: relative;
+    top: 50%;
+    left: 25%;
+}
+
+img:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+img:active {
+    opacity: 0.6;
+    transform: scale(0.9);
+}
+
+
+h1 {
+   
+    font-size: 36px;
+    text-align: center;
+}
+
+h2{
+    margin-left: 10px;  
+    text-align: center; 
+    font-size: 18px;
+    font-weight:300;
+}
+p {
+    display:inline-block;
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    
+}
+button {
+    display:block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #afa276;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+
+
+button:active {
+    opacity: 0.3;
+}
+
+@media screen and (max-width: 440px) {
+    nav {
+        display:none;
+    }
+    header {
+        height:auto;
+        font-size: 32px;
+    }
+    h1 {
+        font-size: 22px;
+        width: 70%;
+        align-items: center;
+        margin-left:auto;
+        margin-right:auto;
+    }
+    h2 {
+       margin-left:auto;
+       margin-right:auto;
+       font-style: italic;
+    }
+    p {
+        font-size: 15px;
+        height: 10%;
+        width: auto;
+        display:block;
+        align-items: center;
+    }
+    img {
+        width: 50%;
+        height: 50%;
+        margin: 0;
+        
+
+    }
+}
